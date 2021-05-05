@@ -1,3 +1,12 @@
 Welcome to the slack-file-download-app wiki!
 
-SlackアプリからKeyを取得してappsettings.jsonに入力してください。
+Slackプラットフォーム上にてメッセージの閲覧権限を持ったSlack Appを作成しました。
+本プログラムは、設定ファイルからSlack AppのAuthKeyを持たせることで、Slack Appとして振舞います。
+
+Slack AppはWebAPIをコールする事ができます。
+WebAPIを利用したいSlackチームにSlackプラットフォーム上でSlack Appをインストールすることで、Slackチームのデータやイベントに対してWebAPI操作が可能です。
+
+本プログラムは、チーム内で投稿されたファイルをDLするアプリとして振舞います。
+データはMax20件です。
+
+※SlackアプリからKeyを取得してappsettings.jsonに入力してください。
